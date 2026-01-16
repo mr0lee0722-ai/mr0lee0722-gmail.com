@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
-import { Step, UploadedFile, CalculationResult, BomItem, InventoryItem, PlanItem } from './types';
+import { Step, UploadedFile, CalculationResult } from './types';
 import { StepIndicator } from './components/StepIndicator';
 import { FileUploader } from './components/FileUploader';
 import { PlanConfigurator } from './components/PlanConfigurator';
 import { ResultsDashboard } from './components/ResultsDashboard';
-import { parseExcelDate, parseNumber, normalizeId } from './utils/excelHelper';
+import { parseNumber, normalizeId } from './utils/excelHelper';
 
 const App: React.FC = () => {
   const [currentStep, setStep] = useState<Step>(Step.BOM_UPLOAD);
@@ -36,7 +36,7 @@ const App: React.FC = () => {
         const dateStartIdx = file.mapping['dateStart'];
         const prodIdx = file.mapping['productId'];
         
-        file.data.forEach((row, rowIndex) => {
+        file.data.forEach((row) => {
            const rawProd = row[prodIdx];
            const prodIdStr = normalizeId(rawProd);
 

@@ -1,6 +1,6 @@
 import React, { useState, useRef } from 'react';
-import { Upload, X, FileSpreadsheet, AlertCircle, CheckCircle, Table as TableIcon, MousePointerClick, Check } from 'lucide-react';
-import { UploadedFile, ExcelColumn } from '../types';
+import { Upload, X, FileSpreadsheet, AlertCircle, CheckCircle, MousePointerClick, Check } from 'lucide-react';
+import { UploadedFile } from '../types';
 import { readExcelFile, detectColumns } from '../utils/excelHelper';
 
 interface FieldDefinition {
