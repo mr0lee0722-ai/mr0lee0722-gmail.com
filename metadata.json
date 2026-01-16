@@ -1,0 +1,5 @@
+{
+  "name": "Warehouse Material Calc",
+  "description": "A warehouse material requirement planning tool that calculates shortages based on BOM, Inventory, and Production Plans.",
+  "requestFramePermissions": []
+}
